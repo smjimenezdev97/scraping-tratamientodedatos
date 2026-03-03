@@ -1,0 +1,54 @@
+
+==================================================
+      RESUMEN COMPLETO - QUICKHUSTLE.XYZ
+==================================================
+Fecha: 2026-03-01 17:00:04
+URL: https://quickhustle.xyz
+
+📊 INFORMACIÓN DEL SERVIDOR
+---------------------------
+Código HTTP: 200
+Servidor: cloudflare
+Tamaño página: 69,530 bytes
+Título: QuickHustle – Hustle Smarter, Get Paid Faster
+
+📋 DATOS EXTRAÍDOS
+------------------
+🍪 Cookies: 0
+📧 Emails: 0
+📞 Teléfonos: 4
+🔑 Tokens/Datos sensibles: 0
+🔗 Enlaces: 3
+📝 Formularios: 0
+📜 Scripts: 36
+🖼️ Imágenes: 0
+⚠️ Vulnerabilidades: 7
+
+⚠️ VULNERABILIDADES DESTACADAS
+-----------------------------
+• Header faltante: X-Frame-Options (Medio)
+• Header faltante: Content-Security-Policy (Medio)
+• Header faltante: X-Content-Type-Options (Medio)
+• Header faltante: Strict-Transport-Security (Medio)
+• Header faltante: X-XSS-Protection (Medio)
+• Header faltante: Referrer-Policy (Medio)
+• Información expuesta: Server (Bajo)
+
+📁 ARCHIVOS GENERADOS
+---------------------
+01_pagina_completa.html - HTML original
+02_cookies.csv - Cookies encontradas
+03_emails.csv - Emails extraídos
+04_telefonos.csv - Números de teléfono
+05_tokens_sensibles.csv - Tokens y datos sensibles
+06_enlaces.csv - Todos los enlaces
+07_formularios.csv - Formularios detectados
+08_scripts.csv - Scripts JavaScript
+09_imagenes.csv - Imágenes de la página
+10_vulnerabilidades.csv - Vulnerabilidades detectadas
+11_info_general.json - Datos en formato JSON
+12_resumen_final.txt - Este resumen
+
+✅ ANÁLISIS COMPLETADO CON ÉXITO
+==================================================
+        

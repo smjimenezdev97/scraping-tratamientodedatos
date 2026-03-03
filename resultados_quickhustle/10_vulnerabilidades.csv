@@ -1,0 +1,8 @@
+﻿tipo,elemento,descripcion,riesgo
+Header faltante,X-Frame-Options,Protección contra clickjacking,Medio
+Header faltante,Content-Security-Policy,Protección contra XSS,Medio
+Header faltante,X-Content-Type-Options,Prevención de MIME sniffing,Medio
+Header faltante,Strict-Transport-Security,Forzar HTTPS,Medio
+Header faltante,X-XSS-Protection,Protección contra XSS,Medio
+Header faltante,Referrer-Policy,Control de referente,Medio
+Información expuesta,Server,Versión del servidor: cloudflare,Bajo
